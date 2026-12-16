@@ -1,3 +1,4 @@
+"use client";
 import { useState, useEffect } from "react";
 
 export default function ThePast() {
@@ -5,10 +6,11 @@ export default function ThePast() {
 
   useEffect(() => {
     fetch(
-      "https://api.github.com/repos/ThomasStG/intermewed/contents/newsletters",
+      "https://api.github.com/repos/ThomasStG/intermewed/contents/newsletter",
     )
       .then((res) => {
         if (!res.ok) throw new Error(res.status);
+        console.log(res);
         return res.json();
       })
       .then((files) => {
@@ -22,13 +24,13 @@ export default function ThePast() {
   }, []);
 
   return (
-    <div>
+    <div className="flex flex-row gap-2">
       {images.map((file) => (
         <img
           key={file.sha + file.name}
-          src={file.download_url}
+          src={/*"/intermewed" + */ file.download_url}
           alt={file.name}
-          width={300}
+          width={800}
           loading="lazy"
         />
       ))}
