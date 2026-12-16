@@ -1,0 +1,37 @@
+import { useState, useEffect } from "react";
+
+export default function ThePast() {
+  const [images, setImages] = useState([]);
+
+  useEffect(() => {
+    fetch(
+      "https://api.github.com/repos/ThomasStG/intermewed/contents/newsletters",
+    )
+      .then((res) => {
+        if (!res.ok) throw new Error(res.status);
+        return res.json();
+      })
+      .then((files) => {
+        setImages(
+          files.filter(
+            (f) => f.type === "file" && /\.(jpe?g|png|webp|gif)$/i.test(f.name),
+          ),
+        );
+      })
+      .catch((err) => console.error("Could not load images", err));
+  }, []);
+
+  return (
+    <div>
+      {images.map((file) => (
+        <img
+          key={file.sha + file.name}
+          src={file.download_url}
+          alt={file.name}
+          width={300}
+          loading="lazy"
+        />
+      ))}
+    </div>
+  );
+}
