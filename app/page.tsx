@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-import ThePast from "./components/ThePast";
+import ThePast from "./components/ThePast/ThePast";
 
 export default function Home() {
   return (
