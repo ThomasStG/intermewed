@@ -6,9 +6,6 @@ const nextConfig: NextConfig = {
   basePath: "/intermewed",
   trailingSlash: true,
   images: { unoptimized: true },
-  experimental: {
-    agentFeedback: true,
-  },
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {
