@@ -24,7 +24,7 @@ export default function ThePast() {
   }, []);
 
   return (
-    <div className="flex flex-col gap-2">
+    <div style="display: flex; flex-direction: column; gap: 1rem;">
       {images.map((file) => (
         <img
           key={file.sha + file.name}
