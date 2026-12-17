@@ -7,6 +7,8 @@ const links = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
   { href: "/newsletters", label: "Newsletters" },
+  { href: "/calendar", label: "Calendar" },
+  { href: "/rules", label: "Rules" },
   { href: "/contact", label: "Contact" },
 ];
 
@@ -14,7 +16,7 @@ export default function Navbar() {
   const pathname = usePathname().replace(/(.)\/$/, "$1"); // ignore trailing slash
 
   return (
-    <nav aria-label="Main">
+    <nav aria-label="Main" className="m-5">
       <ul
         style={{
           display: "flex",
@@ -24,7 +26,7 @@ export default function Navbar() {
         }}
       >
         {links.map(({ href, label }) => (
-          <li key={href}>
+          <li key={href} className="border-2 border-gray-600 rounded-md p-2">
             <Link
               href={href}
               aria-current={pathname === href ? "page" : undefined}

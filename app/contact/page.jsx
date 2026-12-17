@@ -1,5 +1,5 @@
-import About from "../components/About/About";
+import Contact from "../components/Contact/Contact";
 
 export default function ContactPage() {
-  return <About />;
+  return <Contact />;
 }

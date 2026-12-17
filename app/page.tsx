@@ -1,11 +1,14 @@
-import Image from "next/image";
+import Home from "../components/Home/Home";
 
-import ThePast from "./components/ThePast/ThePast";
-
-export default function Home() {
+export default function HomePage() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start"></main>
+    <div className="flex flex-row gap-2">
+      <img
+        src="https://raw.githubusercontent.com/ThomasStG/intermewed/main/images/GroupPhoto.jpg"
+        alt="Intermewed group photo"
+        width={800}
+        style={{ maxWidth: "100%", height: "auto" }}
+      />
     </div>
   );
 }
