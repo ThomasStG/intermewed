@@ -28,7 +28,7 @@ export default function ThePast() {
       {images.map((file) => (
         <img
           key={file.sha + file.name}
-          src={/*"/intermewed" + */ file.download_url}
+          src={file.download_url}
           alt={file.name}
           width={800}
           loading="lazy"
