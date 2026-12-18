@@ -19,6 +19,10 @@
   }
 }
 
+main {
+  padding-top: 60px;
+}
+
 body {
   background: var(--background);
   color: var(--foreground);
@@ -31,16 +35,11 @@ body {
 nav a[aria-current="page"] {
   font-weight: bold;
   text-decoration: underline;
-  color: inherit;
+  color: rgba(18, 10, 107, 1);
 }
 
 nav a {
-  color: inherit;
-}
-
-a,
-a:visited {
-  color: #009688;
+  color: rgba(18, 10, 107, 1);
 }
 
 a:hover {

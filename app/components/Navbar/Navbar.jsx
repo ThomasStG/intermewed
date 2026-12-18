@@ -16,7 +16,10 @@ export default function Navbar() {
   const pathname = usePathname().replace(/(.)\/$/, "$1"); // ignore trailing slash
 
   return (
-    <nav aria-label="Main" className="m-5">
+    <nav
+      aria-label="Main"
+      className="p-2 fixed top-0 left-0 z-100 bg-[#E5D8C5] w-full"
+    >
       <ul
         style={{
           display: "flex",
