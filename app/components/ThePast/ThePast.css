@@ -8,6 +8,7 @@
   position: relative;
   margin: auto;
   height: 100%;
+  width: auto;
 }
 
 /* Hide the images by default */
