@@ -37,6 +37,7 @@
 
 /* Position the "next button" to the right */
 .next {
+  left: auto;
   right: 0;
   border-radius: 3px 0 0 3px;
 }
