@@ -8,7 +8,7 @@ export default function HomePage() {
         alt="Intermewed group photo"
         height={0}
         width={0}
-        style={{ width: "100%", height: "auto" }}
+        style={{ width: "80%", height: "auto" }}
       />
     </div>
   );
